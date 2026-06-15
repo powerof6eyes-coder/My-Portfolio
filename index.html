@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Portfolio — Suman Das</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="logo" href="#">Suman Das</a>
+      <button id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation">☰</button>
+      <nav class="nav" id="main-nav">
+        <a href="#home">Home</a>
+        <a href="#about">About Me</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#certificates">Certificates</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <h1>Hi — I'm Suman Das</h1>
+          <p class="lead">Front-end developer building accessible, performant, and delightful web experiences.</p>
+          <p><a class="cta" href="#projects">See my work</a></p>
+        </div>
+        <div class="hero-photo">
+          <img src="assets/profile.jpg" alt="Suman Das — profile photo" />
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="about container">
+      <h2>About Me</h2>
+      <div class="about-grid">
+        <div>
+          <p>I am a web developer focused on creating responsive and accessible user interfaces. I enjoy turning ideas into production-ready products and learning modern web technologies.</p>
+          <p>Currently available for freelance and full-time opportunities.</p>
+        </div>
+        <ul class="about-list">
+          <li><strong>Location:</strong> Your City, Country</li>
+          <li><strong>Role:</strong> Front-end Developer</li>
+          <li><strong>Email:</strong> <a href="mailto:youremail@example.com">youremail@example.com</a></li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="projects" class="projects container">
+      <h2>Projects</h2>
+      <div class="grid projects-grid">
+        <article class="card project-card">
+          <img src="assets/project1.png" alt="Project 1 screenshot" />
+          <div class="card-body">
+            <h3>Project One</h3>
+            <p>Responsive web app with focus on performance and accessibility.</p>
+            <p class="links"><a href="#">Live</a> · <a href="#">Code</a></p>
+          </div>
+        </article>
+        <article class="card project-card">
+          <img src="assets/project2.png" alt="Project 2 screenshot" />
+          <div class="card-body">
+            <h3>Project Two</h3>
+            <p>Interactive UI component library and design system.</p>
+            <p class="links"><a href="#">Live</a> · <a href="#">Code</a></p>
+          </div>
+        </article>
+        <article class="card project-card">
+          <img src="assets/project3.png" alt="Project 3 screenshot" />
+          <div class="card-body">
+            <h3>Project Three</h3>
+            <p>Data visualization dashboard with charts and maps.</p>
+            <p class="links"><a href="#">Live</a> · <a href="#">Code</a></p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="certificates" class="certificates container">
+      <h2>Certificates</h2>
+      <div class="grid cert-grid">
+        <article class="card cert-card">
+          <h3>Certificate — Web Development</h3>
+          <p>Issued by Example Academy — 2024</p>
+        </article>
+        <article class="card cert-card">
+          <h3>Certificate — JavaScript</h3>
+          <p>Issued by Online Course — 2023</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="contact container">
+      <h2>Contact</h2>
+      <div class="contact-grid">
+        <div class="contact-details">
+          <p><strong>Email:</strong> <a href="mailto:youremail@example.com">youremail@example.com</a></p>
+          <p><strong>Phone:</strong> <a href="tel:+1234567890">+1 (234) 567-890</a></p>
+          <p><strong>Location:</strong> Your City, Country</p>
+          <p class="socials">Find me: <a href="#">GitHub</a> · <a href="#">LinkedIn</a> · <a href="#">Twitter</a></p>
+        </div>
+        <form id="contact-form" class="contact-form">
+          <label>
+            Name
+            <input name="name" required />
+          </label>
+          <label>
+            Email
+            <input name="email" type="email" required />
+          </label>
+          <label>
+            Message
+            <textarea name="message" required></textarea>
+          </label>
+          <button type="submit">Send</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">© Suman Das — Built with HTML, CSS, JS</div>
+  </footer>
+
+  <script src="js/script.js" defer></script>
+</body>
+</html>
